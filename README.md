@@ -1,4 +1,4 @@
-# RevoDB Demo
+# RevoDB 0.1 Demo
 
 **The revolutionary BPMN workflow engine with integrated database. Magnitudes faster then other BPMN workflow engine** 
 
@@ -64,7 +64,7 @@ Install from a clean checkout or with an empty `.rapidoris` directory. The exist
 
 This demo repackages the original Linux x86-64 v0.1.0 benchmark binaries. It supports the existing packaged Simple-A, Simple-B, Warehouse and Broker runs. Its Docker setup uses PostgreSQL 17. See the [benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark#setup-and-first-run) and the [demo downloads](https://github.com/RevoAutomation/RevoDB-Demo/releases).
 
-## Install RevoDB for BPMN-PDF-INVOICE
+## Install RevoDB 0.1 for BPMN-PDF-INVOICE
 
 The separate Linux x86-64 invoice demo uses the RevoDB runtime from the local timed benchmark stack. Install it on Linux or WSL2 and build the runtime image after accepting the evaluation agreement. Follow the [invoice benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark/tree/main/benchmarks/portable/pdf-invoice) for the model, fixtures and reference workload driver.
 
