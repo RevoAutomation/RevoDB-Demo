@@ -1,8 +1,14 @@
 # RevoDB Demo
 
-**One engine for your data and your BPMN workflows.** RevoDB runs BPMN processes where their data lives. Native tasks can read and update business records directly, avoiding network round trips and serialization between a workflow service and a database.
+**The revolutionary BPMN workflow engine with integrated database. Magnitudes faster then other BPMN workflow engine** The Zero-Copy data architecture, what implements workflow orchestration and database in a single engine, with a world leading resource execution planner, sets a new standard. No Java, no Object Serialization, only a single transaction manager leads to execution speed unknown until now in the world of BPMN workflow engines. 
+
+- **dramatic reduction of CPU Cycles executed per process instance. Because of Zero Copy architecture, single transaction manager**
+- **dramatic reduction of RAM per process instance. Because of no Java, no object serialization**
+- **dramatic reduction of IOPs per process instance. Because of the Zero Copy architecture, single transaction manager**
 
 ## Benchmark highlights
+
+![Benchmark results](throughput.svg)
 
 - **BPMN-Warehouse · 7.8× the throughput of CIB seven.** RevoDB completed 492.71 business operations/s versus 63.33 in a five-minute measurement on the same laptop with 32 clients and four load generator processes. The warm-up was two minutes for RevoDB and five minutes for CIB seven. [Setup and results](https://github.com/RevoAutomation/BPMN-complexBenchmark/blob/1e31f65971fe0e8d92bfb65f95acbc8c15a220c3/results/2026-11-29-multi-engine/README.md)
 - **BPMN-PDF-INVOICE · 363.82 correctly posted invoices/s.** The RevoDB 19 run used four clients, 1,000 warm-up invoices and 30,000 measured invoices. [Setup and results](https://github.com/RevoAutomation/BPMN-complexBenchmark/blob/1e31f65971fe0e8d92bfb65f95acbc8c15a220c3/results/2026-12-01-pdf-invoice/README.md)
