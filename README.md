@@ -4,6 +4,7 @@
 
 The Zero-Copy data architecture, what implements workflow orchestration and database in a single engine, with a world leading resource execution planner, sets a new standard. 
 No Java, no Object Serialization, only a single transaction manager leads to execution speed unknown until now in the world of BPMN workflow engines. 
+Fully ACID-compliant relational database integrated. PostgreSQL compatible protocol. 
 
 - **dramatic reduction of CPU Cycles executed per process instance.**
 - **dramatic reduction of RAM consumption per process instance.**
@@ -24,6 +25,7 @@ No Java, no Object Serialization, only a single transaction manager leads to exe
 - **Zero-copy handoff for native tasks.** Business records stay in the database, saving the transfer and serialization step between services.
 - **One transaction manager.** Synchronous workflow steps can commit or roll back business changes, process state and execution history together.
 - **Workflow and query planning in one engine.** The BPMN compiler prepares a native workflow plan at deployment. The database query planner optimizes the data operations that plan invokes.
+- **No Java, no Objects, no Object Serialization.
 
 ## Simpler operations
 
@@ -62,9 +64,9 @@ Install from a clean checkout or with an empty `.rapidoris` directory. The exist
 
 This demo repackages the original Linux x86-64 v0.1.0 benchmark binaries. It supports the existing packaged Simple-A, Simple-B, Warehouse and Broker runs. Its Docker setup uses PostgreSQL 17. See the [benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark#setup-and-first-run) and the [demo downloads](https://github.com/RevoAutomation/RevoDB-Demo/releases).
 
-## Install RevoDB 19 for BPMN-PDF-INVOICE
+## Install RevoDB for BPMN-PDF-INVOICE
 
-The separate Linux x86-64 invoice demo uses the RevoDB 19 runtime from the local timed benchmark stack. Install it on Linux or WSL2 and build the runtime image after accepting the evaluation agreement. Follow the [invoice benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark/tree/main/benchmarks/portable/pdf-invoice) for the model, fixtures and reference workload driver.
+The separate Linux x86-64 invoice demo uses the RevoDB runtime from the local timed benchmark stack. Install it on Linux or WSL2 and build the runtime image after accepting the evaluation agreement. Follow the [invoice benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark/tree/main/benchmarks/portable/pdf-invoice) for the model, fixtures and reference workload driver.
 
 ~~~sh
 release=https://github.com/RevoAutomation/RevoDB-Demo/releases/download/v0.1.0-demo.3
