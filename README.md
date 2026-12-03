@@ -26,3 +26,18 @@ For unattended installation, review the agreement with `bash ./install-revodb-de
 Install from a clean checkout or with an empty `.rapidoris` directory. The existing runner expects this directory and the original internal filenames. You can install elsewhere by passing `--target=DIR`. The archive contains the evaluation agreement and the original third-party notices.
 
 This demo repackages the original Linux x86-64 v0.1.0 benchmark binaries. It supports the existing packaged Simple-A, Simple-B, Warehouse and Broker runs. Its Docker setup uses PostgreSQL 17. See the [benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark#setup-and-first-run) and the [demo downloads](https://github.com/RevoAutomation/RevoDB-Demo/releases).
+
+## Install RevoDB 19 for BPMN-PDF-INVOICE
+
+The separate Linux x86-64 invoice demo uses the RevoDB 19 runtime from the local timed benchmark stack. Install it on Linux or WSL2 and build the runtime image after accepting the evaluation agreement. Follow the [invoice benchmark setup](https://github.com/RevoAutomation/BPMN-complexBenchmark/tree/main/benchmarks/portable/pdf-invoice) for the model, fixtures and reference workload driver.
+
+~~~sh
+release=https://github.com/RevoAutomation/RevoDB-Demo/releases/download/v0.1.0-demo.3
+for asset in install-revodb19-demo.sh revodb19-demo-linux-amd64.tar.gz SHA256SUMS; do
+  curl -fLO "$release/$asset" || exit 1
+done
+sha256sum -c SHA256SUMS || exit 1
+bash ./install-revodb19-demo.sh && docker build -t revodb:invoice-demo .revodb19
+~~~
+
+For automation, review the terms with `bash ./install-revodb19-demo.sh --show-license`. Use `--accept-license=0.2` if you accept them. Use a separate download directory for the two demo releases so each retains its own checksum file.
