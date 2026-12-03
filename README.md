@@ -1,5 +1,28 @@
 # RevoDB Demo
 
+**One engine for your data and your BPMN workflows.** RevoDB runs BPMN processes where their data lives. Native tasks can read and update business records directly, avoiding network round trips and serialization between a workflow service and a database.
+
+## Benchmark highlights
+
+- **BPMN-Warehouse · 7.8× the throughput of CIB seven.** RevoDB completed 492.71 business operations/s versus 63.33 in a five-minute measurement on the same laptop with 32 clients and four load generator processes. The warm-up was two minutes for RevoDB and five minutes for CIB seven. [Setup and results](https://github.com/RevoAutomation/BPMN-complexBenchmark/blob/1e31f65971fe0e8d92bfb65f95acbc8c15a220c3/results/2026-11-29-multi-engine/README.md)
+- **BPMN-PDF-INVOICE · 363.82 correctly posted invoices/s.** The RevoDB 19 run used four clients, 1,000 warm-up invoices and 30,000 measured invoices. [Setup and results](https://github.com/RevoAutomation/BPMN-complexBenchmark/blob/1e31f65971fe0e8d92bfb65f95acbc8c15a220c3/results/2026-12-01-pdf-invoice/README.md)
+
+## Why RevoDB is fast
+
+- **Zero-copy handoff for native tasks.** Business records stay in the database, saving the transfer and serialization step between services.
+- **One transaction manager.** Synchronous workflow steps can commit or roll back business changes, process state and execution history together.
+- **Workflow and query planning in one engine.** The BPMN compiler prepares a native workflow plan at deployment. The database query planner optimizes the data operations that plan invokes.
+
+## Simpler operations
+
+- **One backup and restore.** Business data, process definitions, instance state and history can share a recovery point when stored in the same RevoDB database.
+- **Familiar tools.** Support for the PostgreSQL wire protocol gives operators access to compatible clients and tools such as `psql`.
+
+## In development
+
+- **Full BPMN 2.0 compatibility** is planned.
+- **AI-assisted runtime optimization.** The plan advisor pilot links expensive database operations to BPMN tasks and helps evaluate proposed improvements with before-and-after plans. Automatic runtime tuning is planned.
+
 RevoDB Demo is available for non-production evaluation and reproducible benchmarking.
 
 ## Access and terms
